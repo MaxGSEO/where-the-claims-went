@@ -1,0 +1,9 @@
+Workflow,Calls,Nonempty,Empty,Failed,Incomplete calls,USD,Exact overlap
+OA off,171,75,18,0,0,0.20092,13.5%
+OA medium,169,71,1,21,20,0.44614,14.1%
+LangExtract 1,93,93,0,0,0,0.13382,10.1%
+LangExtract 3,93,93,0,0,0,0.11946,18.6%
+AWS,186,93,0,0,0,0.16687,1.9%
+ORCA,93,93,0,0,0,0.08075,3.6%
+"OA medium, 16k",51,23,0,1,0,0.14890,10.7%
+"OA off, 16k",43,16,8,0,0,0.04990,10.9%

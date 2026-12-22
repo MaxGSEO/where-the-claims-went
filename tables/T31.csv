@@ -1,0 +1,8 @@
+Workflow,Available /38,One record,"Explicit, including joins",Including context,Explicit on shared 19
+"LangExtract, first pass",38,23–25,25–28,35–37,14
+"LangExtract, both passes merged",38,23–25,25–28,35–37,14
+AWS lexical graph,38,21–24,34–35,35–38,17–18
+Ontology Anything strict,38,8–11,10–12,16–18,7–8
+ORCA claim-first,38,30–31,35–36,36–37,19
+Claimify adaptation,35,14–15,27–28,34–35,16
+EDC adaptation,20,11,19,20,18

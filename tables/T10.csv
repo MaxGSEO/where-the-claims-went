@@ -1,0 +1,26 @@
+Panel,Question and verdict,Reader 1,Reader 2
+G,ambiguous E,7/7,5/9
+G,ambiguous P,3/3,1/1
+G,ambiguous Q,1/1,1/1
+G,ambiguous V,1/1,1/1
+G,negative E,21/55,9/56
+G,negative Q,13/14,12/13
+G,negative V,3/3,3/3
+G,positive C,37/37,33/33
+G,positive D,3/3,3/3
+G,positive E,10/25,11/20
+G,positive O,15/15,15/17
+G,positive P,26/26,21/21
+G,positive S,7/86,8/98
+I,ambiguous E,26/26,19/27
+I,ambiguous P,7/7,6/6
+I,ambiguous V,1/1,1/1
+I,negative E,68/218,106/213
+I,negative Q,24/24,28/29
+I,negative V,5/5,5/5
+I,positive C,42/42,41/41
+I,positive D,5/5,2/3
+I,positive E,120/144,55/148
+I,positive O,1/1,0/1
+I,positive P,92/92,89/90
+I,positive S,36/396,14/397

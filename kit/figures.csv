@@ -1,0 +1,37 @@
+figure,series,measure,count,denominator
+1,claim,exact,247,730
+1,supporting_passage,exact,591,620
+2,OA medium runs 1 and 2,lost,7,38
+2,OA medium runs 1 and 2,both,11,38
+2,OA medium runs 1 and 2,gained,7,38
+2,OA medium runs 1 and 2,neither,13,38
+3,oa_none,answered in 0 runs,18,38
+3,oa_none,answered in 1 runs,11,38
+3,oa_none,answered in 2 runs,6,38
+3,oa_none,answered in 3 runs,3,38
+3,oa_medium,answered in 0 runs,10,38
+3,oa_medium,answered in 1 runs,13,38
+3,oa_medium,answered in 2 runs,5,38
+3,oa_medium,answered in 3 runs,10,38
+3,lx_one,answered in 0 runs,2,38
+3,lx_one,answered in 1 runs,1,38
+3,lx_one,answered in 2 runs,2,38
+3,lx_one,answered in 3 runs,33,38
+3,lx_three,answered in 0 runs,2,38
+3,lx_three,answered in 1 runs,2,38
+3,lx_three,answered in 2 runs,3,38
+3,lx_three,answered in 3 runs,31,38
+3,aws,answered in 0 runs,2,38
+3,aws,answered in 1 runs,0,38
+3,aws,answered in 2 runs,1,38
+3,aws,answered in 3 runs,35,38
+3,orca,answered in 0 runs,2,38
+3,orca,answered in 1 runs,1,38
+3,orca,answered in 2 runs,1,38
+3,orca,answered in 3 runs,34,38
+4,direct,checks with companion,7,63
+4,direct,checks without companion,56,63
+4,existing,checks with companion,35,126
+4,existing,checks without companion,91,126
+4,bounded,checks with companion,49,126
+4,bounded,checks without companion,77,126

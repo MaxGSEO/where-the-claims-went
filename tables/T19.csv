@@ -1,0 +1,9 @@
+Workflow,Both protected,Both silent,Negative flags,Ambiguity flags
+OA off,17,23,0 of 42,0 of 6
+OA medium,23,11,0 of 36,0 of 4
+LangExtract 1,42,0,0 of 42,0 of 6
+LangExtract 3,41,0,1 of 42,0 of 6
+AWS,39,0,3 of 42,1 of 6
+ORCA,40,0,1 of 42,0 of 6
+"OA off, 16k",2,6,0 of 9,N/A
+"OA medium, 16k",8,0,0 of 9,N/A

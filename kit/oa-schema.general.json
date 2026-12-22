@@ -1,0 +1,168 @@
+{
+  "entity_types": [
+    {
+      "name": "Offering",
+      "description": "A named service, program or package described by a source."
+    },
+    {
+      "name": "Workflow",
+      "description": "A plan that groups activities into a process."
+    },
+    {
+      "name": "Activity",
+      "description": "An action carried out as part of a workflow or service."
+    },
+    {
+      "name": "Resource",
+      "description": "An input, instrument or material needed for an activity."
+    },
+    {
+      "name": "Objective",
+      "description": "An intended result, distinct from an observed finding."
+    },
+    {
+      "name": "Subject",
+      "description": "An item, population or topic to which a statement applies."
+    },
+    {
+      "name": "Actor",
+      "description": "A person or organization responsible for an action or statement."
+    },
+    {
+      "name": "Claim",
+      "description": "An attributed assertion retaining its scope, qualifications and polarity."
+    },
+    {
+      "name": "Observation",
+      "description": "A reported value with unit, time and comparison context where available."
+    },
+    {
+      "name": "Document",
+      "description": "A particular source version with a stable identifier."
+    },
+    {
+      "name": "Passage",
+      "description": "A verbatim span located within one document version."
+    },
+    {
+      "name": "Term",
+      "description": "A source label or externally defined vocabulary entry."
+    }
+  ],
+  "relation_types": [
+    {
+      "name": "Offering_follows",
+      "source": "Offering",
+      "target": "Workflow",
+      "description": "The source explicitly associates this offering with a workflow."
+    },
+    {
+      "name": "Offering_includes",
+      "source": "Offering",
+      "target": "Activity",
+      "description": "The offering explicitly includes this activity."
+    },
+    {
+      "name": "Workflow_contains",
+      "source": "Workflow",
+      "target": "Activity",
+      "description": "An activity forms part of the plan."
+    },
+    {
+      "name": "Activity_precedes",
+      "source": "Activity",
+      "target": "Activity",
+      "description": "The source specifies this order."
+    },
+    {
+      "name": "Activity_uses",
+      "source": "Activity",
+      "target": "Resource",
+      "description": "The resource participates in the activity."
+    },
+    {
+      "name": "Activity_aimsAt",
+      "source": "Activity",
+      "target": "Objective",
+      "description": "The source presents an intended outcome."
+    },
+    {
+      "name": "Activity_appliesTo",
+      "source": "Activity",
+      "target": "Subject",
+      "description": "The activity concerns this subject."
+    },
+    {
+      "name": "Actor_performs",
+      "source": "Actor",
+      "target": "Activity",
+      "description": "The actor carries out the activity."
+    },
+    {
+      "name": "Claim_attributedTo",
+      "source": "Claim",
+      "target": "Actor",
+      "description": "The source attributes the assertion to this actor."
+    },
+    {
+      "name": "Claim_aboutOffering",
+      "source": "Claim",
+      "target": "Offering",
+      "description": "The statement concerns this offering."
+    },
+    {
+      "name": "Claim_aboutActivity",
+      "source": "Claim",
+      "target": "Activity",
+      "description": "The statement concerns this activity."
+    },
+    {
+      "name": "Claim_scopedTo",
+      "source": "Claim",
+      "target": "Subject",
+      "description": "The assertion is limited to this subject."
+    },
+    {
+      "name": "Claim_reports",
+      "source": "Claim",
+      "target": "Observation",
+      "description": "A value is explicitly reported with this assertion."
+    },
+    {
+      "name": "Claim_supportedBy",
+      "source": "Claim",
+      "target": "Passage",
+      "description": "This passage supplies evidence for the assertion."
+    },
+    {
+      "name": "Observation_supportedBy",
+      "source": "Observation",
+      "target": "Passage",
+      "description": "The passage states this observation and its qualifiers."
+    },
+    {
+      "name": "Passage_partOf",
+      "source": "Passage",
+      "target": "Document",
+      "description": "The passage can be located in this document version."
+    },
+    {
+      "name": "Document_mentions",
+      "source": "Document",
+      "target": "Term",
+      "description": "The source uses this label."
+    },
+    {
+      "name": "Activity_namedBy",
+      "source": "Activity",
+      "target": "Term",
+      "description": "The source names this activity using this label."
+    },
+    {
+      "name": "Term_candidateMatch",
+      "source": "Term",
+      "target": "Term",
+      "description": "A proposed vocabulary mapping that still requires review."
+    }
+  ]
+}

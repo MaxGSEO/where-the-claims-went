@@ -1,0 +1,5 @@
+Workflow,Eligible in 24,In all 31,Support weight,Defect weight,Split weight,Weighted support
+OA strict,371,419,289,30,52,77.9%
+ORCA,472,569,420,22,30,89.0%
+AWS,826,1076,671,155,0,81.2%
+LangExtract,590,730,543,19,28,92.0%

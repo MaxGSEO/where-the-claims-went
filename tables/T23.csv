@@ -1,0 +1,7 @@
+Workflow,"Original parser, six months","Expanded parser, six months","Original parser, later","Expanded parser, later"
+OA off,0/12,0/12,0/6,0/6
+OA medium,0/12,0/12,0/6,0/6
+LangExtract 1,3/12,3/12,6/6,6/6
+LangExtract 3,0/12,4/12,4/6,6/6
+AWS,0/12,0/12,0/6,0/6
+ORCA,0/12,0/12,0/6,2/6

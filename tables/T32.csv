@@ -1,0 +1,9 @@
+Configuration,Completed blocks /31,Available positives /38,One record /38,Including explicit links /38
+Ontology Anything · none,31,38,4,5
+Ontology Anything · medium,23,26,7–9,10
+LangExtract · one example,30,37,16–19,23–25
+LangExtract · three examples,31,38,20–22,25–26
+Claimify · prompt only,29,36,16–18,26–27
+Claimify · enforced,31,38,21–22,32–33
+EDC · prompt only,25,29,18–19,26–27
+EDC · enforced,27,33,21–23,26–28

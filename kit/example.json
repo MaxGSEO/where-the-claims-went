@@ -1,0 +1,56 @@
+{
+  "text": "The archive team reported that it reviewed 12 folders on Monday.",
+  "orca_response": {
+    "claims": [
+      {
+        "claim_text": "The archive team reported that it reviewed 12 folders on Monday.",
+        "claim_kind": "other",
+        "polarity": "affirmed",
+        "modality": "reported",
+        "scope": "Monday",
+        "attribution": "The archive team",
+        "qualifiers": [
+          "12 folders",
+          "Monday"
+        ],
+        "quotes": [
+          "The archive team reported that it reviewed 12 folders on Monday."
+        ]
+      }
+    ]
+  },
+  "entities": {
+    "c1": "Claim",
+    "a1": "Actor",
+    "o1": "Observation",
+    "p1": "Passage",
+    "d1": "Document"
+  },
+  "edges": [
+    [
+      "c1",
+      "Claim_attributedTo",
+      "a1"
+    ],
+    [
+      "c1",
+      "Claim_reports",
+      "o1"
+    ],
+    [
+      "c1",
+      "Claim_supportedBy",
+      "p1"
+    ],
+    [
+      "o1",
+      "Observation_supportedBy",
+      "p1"
+    ],
+    [
+      "p1",
+      "Passage_partOf",
+      "d1"
+    ]
+  ]
+}

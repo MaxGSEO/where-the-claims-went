@@ -1,0 +1,97 @@
+{
+  "type": "json_schema",
+  "json_schema": {
+    "name": "source_claims",
+    "strict": true,
+    "schema": {
+      "type": "object",
+      "required": [
+        "claims"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "claims": {
+          "type": "array",
+          "items": {
+            "additionalProperties": false,
+            "properties": {
+              "claim_text": {
+                "title": "Claim Text",
+                "type": "string"
+              },
+              "claim_kind": {
+                "enum": [
+                  "outcome",
+                  "goal",
+                  "risk",
+                  "regulatory",
+                  "practice",
+                  "other"
+                ],
+                "title": "Claim Kind",
+                "type": "string"
+              },
+              "polarity": {
+                "enum": [
+                  "affirmed",
+                  "negated",
+                  "mixed"
+                ],
+                "title": "Polarity",
+                "type": "string"
+              },
+              "modality": {
+                "enum": [
+                  "asserted",
+                  "possible",
+                  "conditional",
+                  "intended",
+                  "reported",
+                  "unknown",
+                  "not_established",
+                  "no_promise"
+                ],
+                "title": "Modality",
+                "type": "string"
+              },
+              "scope": {
+                "title": "Scope",
+                "type": "string"
+              },
+              "attribution": {
+                "title": "Attribution",
+                "type": "string"
+              },
+              "qualifiers": {
+                "items": {
+                  "type": "string"
+                },
+                "title": "Qualifiers",
+                "type": "array"
+              },
+              "quotes": {
+                "items": {
+                  "type": "string"
+                },
+                "title": "Quotes",
+                "type": "array"
+              }
+            },
+            "required": [
+              "claim_text",
+              "claim_kind",
+              "polarity",
+              "modality",
+              "scope",
+              "attribution",
+              "qualifiers",
+              "quotes"
+            ],
+            "title": "ProposedClaim",
+            "type": "object"
+          }
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "prompt_description": "Extract each explicit claim in order. Copy its supporting passage verbatim. Preserve subject, relation, object, attribution, negation, uncertainty, comparator, timing and scope when present. Leave unknown attributes empty. Never infer clinical equivalence.",
+  "one_example": [
+    {
+      "text": "Team A proposed a six-week review for case A.",
+      "attributes": {
+        "subject": "Team A",
+        "relation": "proposed",
+        "object": "review",
+        "scope": "case A",
+        "timing": "six-week",
+        "status": "proposed",
+        "attribution": "Team A"
+      }
+    }
+  ],
+  "three_examples": [
+    {
+      "text": "Team A proposed a six-week review for case A.",
+      "attributes": {
+        "subject": "Team A",
+        "relation": "proposed",
+        "object": "review",
+        "scope": "case A",
+        "timing": "six-week",
+        "status": "proposed",
+        "attribution": "Team A"
+      }
+    },
+    {
+      "text": "The archive committee did not extend the loan for the paper collection.",
+      "attributes": {
+        "subject": "The archive committee",
+        "relation": "extend",
+        "object": "the loan",
+        "scope": "the paper collection",
+        "negation": "did not"
+      }
+    },
+    {
+      "text": "The workshop coordinator reported that the copper latch may last longer than the brass latch in dry storage.",
+      "attributes": {
+        "subject": "the copper latch",
+        "relation": "last longer",
+        "comparator": "the brass latch",
+        "attribution": "The workshop coordinator",
+        "uncertainty": "may",
+        "scope": "in dry storage"
+      }
+    }
+  ],
+  "extraction_class": "claim",
+  "extraction_text": "Same as the complete example text in each example",
+  "use_schema_constraints": false
+}

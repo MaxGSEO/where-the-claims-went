@@ -1,0 +1,5 @@
+Output,Both saw an explicit limitation,Both saw silence,Split on limitation vs silence,Both flagged,Flag vs silence,Unavailable
+AWS,6,3,4,1,0,0
+LangExtract,6,3,4,0,1,0
+Original ORCA,6,3,5,0,0,0
+Ontology Anything strict,3,6,4,0,0,1

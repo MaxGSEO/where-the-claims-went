@@ -1,0 +1,39 @@
+question,set,run1,run2
+A09,lost,credited,length
+A12,lost,credited,not credited
+P01,lost,credited,no graph
+P02,lost,credited,no graph
+P08,lost,credited,length
+P12,lost,credited,not credited
+P17,lost,credited,length
+A02,gained,not credited,credited
+A06,gained,not credited,credited
+H07,gained,not credited,credited
+H12,gained,not credited,credited
+H13,gained,not credited,credited
+P10,gained,length,credited
+P11,gained,length,credited
+A04,both,credited,credited
+A05,both,credited,credited
+A16,both,credited,credited
+H03,both,credited,credited
+H08,both,credited,credited
+H11,both,credited,credited
+H15,both,credited,credited
+P05,both,credited,credited
+P06,both,credited,credited
+P14,both,credited,credited
+P15,both,credited,credited
+A01,neither,length,not credited
+A03,neither,not credited,not credited
+A11,neither,length,length
+A14,neither,not credited,not credited
+A17,neither,not credited,not credited
+A19,neither,length,length
+H01,neither,not credited,length
+H05,neither,not credited,not credited
+H09,neither,length,not credited
+P03,neither,not credited,no graph
+P04,neither,not credited,not credited
+P18,neither,length,length
+P19,neither,length,length

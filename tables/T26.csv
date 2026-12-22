@@ -1,0 +1,4 @@
+Text we checked,Exact match,Different text at the interval,No interval
+"Claim wording, all 730 claims",247,409,74
+"Supporting passage, where supplied",591,29,0
+"Prefer the passage, otherwise use the claim",637,90,3

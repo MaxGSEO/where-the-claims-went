@@ -1,0 +1,3 @@
+Measure,OneKE-based baseline,Semantica
+Assertions recovered in each run,"113, 112, 94","138, 142, 142"
+Critical-condition loss flags in each run,"7, 9, 5","16, 16, 12"

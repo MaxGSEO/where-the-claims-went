@@ -1,0 +1,7 @@
+Workflow,Run 1,Run 2,Run 3,Never,Once,Twice,All three
+OA off,9,8,15,18,11,6,3
+OA medium,18,18,17,10,13,5,10
+LangExtract 1,35,36,33,2,1,2,33
+LangExtract 3,34,33,34,2,2,3,31
+AWS,35,36,36,2,0,1,35
+ORCA,35,36,34,2,1,1,34

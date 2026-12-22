@@ -1,0 +1,10 @@
+Source,Statement checked
+1,"AEVS constrains triple extraction to source anchors with character positions, then uses restoration-based verification and a coverage supplement."
+2,VeriScore evaluates the factuality of verifiable claims in long-form outputs that can contain both verifiable and unverifiable content.
+3,Evidence Inference 2.0 asks systems to infer how two treatments compare for a specified outcome from a trial article and identify supporting evidence.
+4,"Text2KGBench evaluates fact extraction, ontology conformance, and hallucination for KG generation guided by a given ontology."
+5,"In the NeurIPS paper, MINE-1 evaluates whether selected source facts can be recovered from an extracted KG, and MINE-2 evaluates KG-assisted retrieval and answer generation."
+6,"RDF 1.2 triple terms can be objects of rdf:reifies, allowing a graph to describe a proposition without asserting it."
+7,"PROV-O describes provenance in OWL 2 using entities, activities, and agents and their relationships."
+8,"SEPIO models scientific claims, their lines of evidence, and the data items and production context behind that evidence."
+9,SSSOM standardizes sharing ontology mappings together with metadata that helps consumers interpret and apply them.

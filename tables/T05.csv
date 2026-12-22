@@ -1,0 +1,9 @@
+Experiment,Reader,Exports,Filled slots,Checks with ≥1 filled slot,Checks with none
+Original,direct,4,11,14,14
+Original,assisted,4,18,21,7
+Expanded,direct,8,0,0,56
+Expanded,existing,8,2,7,49
+Expanded,bounded,8,42,49,7
+Three rounds,direct,9,3,7,56
+Three rounds,existing,18,13,35,91
+Three rounds,bounded,18,21,49,77

@@ -1,0 +1,8 @@
+Display,Splits resolved,Still split,Earlier agreement lost
+aws,"neg EV → VV, pos CD → EE, pos CP → CC, pos ES → SS","pos DS → DS, pos ES → ES","amb EE → EP, neg EE → EQ"
+claimify,"neg EV → VV, pos CE → CC, pos CP → CC, pos ES → SS",—,"amb EE → EP, neg EE → EV"
+lx1,"pos CE → EE, pos DS → SS",—,amb EE → EP
+lx1+lx2,"pos CD → DD, pos CS → CC",—,—
+lx2,"pos CE → EE, pos DS → SS",—,amb EE → EP
+oa,"pos DP → DD, pos OP → OO","amb QV → PV, neg EV → EQ, pos DP → CP, pos ES → ES, pos PS → CS, pos PS → PS",—
+orca,"pos CD → CC, pos CS → SS",—,amb VV → PV

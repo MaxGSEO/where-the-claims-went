@@ -1,0 +1,5 @@
+Question,Relevant work,What remains open here
+Which statements in a generated answer can we check?,VeriScore separates verifiable content for factuality evaluation.,Can we preserve the original speaker and conditions before generation?
+Can a system find the evidence for a comparison in a trial report?,Evidence Inference 2.0 supplies a comparison and outcome.,Can an extractor discover and represent all the arms and visits without receiving the question?
+Does an extracted fact fit a supplied ontology?,"Text2KGBench evaluates extraction, conformance and hallucination.",Will a valid relation still preserve an exception or a disclaimer?
+Can we recover source information from the graph?,KGGen and MINE evaluate recovery and downstream answering. MINE-2 also uses source chunks.,What can the exported fields answer on their own?

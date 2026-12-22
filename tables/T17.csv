@@ -1,0 +1,7 @@
+Workflow,Available,One record,With explicit joins,With context,Shared across runs,Always on shared
+OA off,38 / 38 / 38,7 / 7 / 12,9 / 8 / 15,17 / 20 / 23,38,3
+OA medium,30 / 27 / 32,12 / 13 / 12,18 / 18 / 17,23 / 19 / 21,23,10
+LangExtract 1,38 / 38 / 38,23 / 24 / 24,35 / 36 / 33,35 / 36 / 34,38,33
+LangExtract 3,38 / 38 / 38,24 / 23 / 24,34 / 33 / 34,34 / 33 / 35,38,31
+AWS,38 / 38 / 38,23 / 24 / 23,35 / 36 / 36,35 / 36 / 36,38,35
+ORCA,38 / 38 / 38,31 / 29 / 30,35 / 36 / 34,35 / 36 / 34,38,34
